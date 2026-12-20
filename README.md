@@ -19,6 +19,8 @@
 Building practical software, analysing systems, and designing clear digital experiences.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Rasith16-181717?style=flat-square&logo=github)](https://github.com/Rasith16)
+[![Behance](https://img.shields.io/badge/Behance-Portfolio-1769FF?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/rasithkhan16)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rasithkhan)
 ![Location](https://img.shields.io/badge/Location-India-138808?style=flat-square)
 
 </div>
@@ -35,6 +37,7 @@ I enjoy understanding a problem from both the technical and user perspectives â€
 - Working with relational databases including **PostgreSQL** and **MySQL**.
 - Analysing application behaviour, data inconsistencies, and system integration issues.
 - Creating user-centred interfaces and prototypes with **Figma**.
+- Supporting UI/UX learning through student mentoring and design evaluation activities.
 - Exploring practical applications of AI-assisted development and offline AI tools.
 
 ## Technology
@@ -90,6 +93,10 @@ These are selected projects and areas I have worked on or explored. Public sourc
 
 > Some of the systems and projects I work with are internal or company-related. I do not publish confidential code, business data, credentials, or infrastructure details.
 
+## Design Portfolio
+
+My UI/UX and visual design work is available on [Behance](https://www.behance.net/rasithkhan16). For professional background and experience, connect with me on [LinkedIn](https://www.linkedin.com/in/rasithkhan).
+
 ## What Iâ€™m Exploring
 
 - Reliable backend architecture and API development.
@@ -113,6 +120,8 @@ These are selected projects and areas I have worked on or explored. Public sourc
 
 <div align="center">
 
+[![Behance](https://img.shields.io/badge/Behance-View_Design_Work-1769FF?style=for-the-badge&logo=behance)](https://www.behance.net/rasithkhan16)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rasithkhan)
 [![GitHub](https://img.shields.io/badge/GitHub-View_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/Rasith16)
 
 </div>
