@@ -1,14 +1,7 @@
-<!-- Profile Banner -->
+<!-- Profile banner -->
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Rasith Khan — Software Developer, System Analyst, UI/UX Designer" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Rasith Khan — Software Developer, System Analyst and UI/UX Designer" width="100%" />
 </div>
-
----
-
-<!--
-  Rasith Khan | GitHub Profile
-  Keep project claims factual and link only repositories that are public.
--->
 
 <div align="center">
 
@@ -16,35 +9,77 @@
 
 ### Software Developer · System Analyst · UI/UX Designer
 
-Building practical software, analysing systems, and designing clear digital experiences.
+I build practical software, analyse workflows and systems, and design digital experiences that solve real problems.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Rasith16-181717?style=flat-square&logo=github)](https://github.com/Rasith16)
-[![Behance](https://img.shields.io/badge/Behance-Portfolio-1769FF?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/rasithkhan16)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/rasithkhan)
-![Location](https://img.shields.io/badge/Location-India-138808?style=flat-square)
+[![GitHub](https://img.shields.io/badge/GitHub-Rasith16-181717?style=for-the-badge&logo=github)](https://github.com/Rasith16)
+[![Behance](https://img.shields.io/badge/Behance-Design_Portfolio-1769FF?style=for-the-badge&logo=behance)](https://www.behance.net/rasithkhan16)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin)](https://in.linkedin.com/in/rasithkhan)
 
 </div>
 
 ---
 
-## About
+## About Me
 
-I’m a software developer and system analyst with an interest in building useful applications and improving the way people work with technology. My experience spans internal web application development, database-backed systems, application troubleshooting, workflow analysis, and UI/UX design.
+I work across software development, system analysis, IT operations, and UI/UX design. My focus is on understanding how a process works, identifying the problem behind it, and building or improving a solution that is useful for the people who depend on it.
 
-I enjoy understanding a problem from both the technical and user perspectives — from analysing a workflow and its data to building a practical solution.
+My development work includes Python-based backend applications, APIs, database-driven tools, and internal workflow solutions. Alongside engineering, I bring a design perspective through interface design, prototyping, visual communication, and video editing.
 
-- Developing backend services and internal web applications with **Python**, **FastAPI**, and **Django**.
-- Working with relational databases including **PostgreSQL** and **MySQL**.
-- Analysing application behaviour, data inconsistencies, and system integration issues.
-- Creating user-centred interfaces and prototypes with **Figma**.
-- Supporting UI/UX learning through student mentoring and design evaluation activities.
-- Exploring practical applications of AI-assisted development and offline AI tools.
+- Building backend applications and APIs with **Python**, **FastAPI**, and **Django**.
+- Working with **PostgreSQL** and **MySQL** for application data and operational workflows.
+- Investigating application issues, data inconsistencies, and system integration problems.
+- Designing user flows, wireframes, and interfaces with **Figma** and **Adobe XD**.
+- Supporting IT operations and enterprise applications in a manufacturing environment.
+- Sharing UI/UX knowledge through student mentoring and design evaluation.
+
+## What I Work On
+
+| Area | Focus |
+|---|---|
+| **Software Engineering** | Backend development, APIs, internal web applications, and automation |
+| **System Analysis** | Workflow analysis, application troubleshooting, data checks, and integration support |
+| **Database Engineering** | Relational database design, SQL queries, and application data management |
+| **Product & UI/UX Design** | User flows, wireframes, prototypes, interface design, and usability |
+| **Creative Production** | Motion graphics, video editing, presentation visuals, and communication assets |
+| **IT Operations** | Hardware and system support, technical documentation, and enterprise application support |
+
+## Featured Projects
+
+These projects represent application development, product design, and technical problem-solving work. Some are personal concepts or internal projects, so public source code is shared only when it is appropriate to do so.
+
+### Software & Application Development
+
+| Project | Overview | Technologies / Focus |
+|---|---|---|
+| **Nexora AI** | Architecture for a private, offline troubleshooting assistant that can help a team search its internal knowledge documents. | Python, PostgreSQL, pgvector, local AI workflows |
+| **Employee Portal** | Employee-focused web application with database-backed workflows. | Django, PostgreSQL |
+| **MES / Mini MES** | Manufacturing workflow and operational application development. | Python, FastAPI, database integration |
+| **NC IT Toolkit / SmartPDF Studio** | Internal productivity and document utility concepts, including offline document workflows. | Python, application tooling |
+
+### Product & UI/UX Design
+
+| Project | Overview | Focus |
+|---|---|---|
+| **ParkQwik** | EV charging discovery and related product experiences. | UX flows, interface design, product thinking |
+| **Least Action** | Service-booking website and booking experience. | UX structure, wireframes, UI design |
+| **Desktop Status Bar** | Recreation of a desktop status-bar interface. | Interface design, visual detail |
+
+See my [Behance portfolio](https://www.behance.net/rasithkhan16) for design work. One publicly indexed project is [Recreate Desktop Status Bar](https://www.behance.net/gallery/214077511/Recreate-Desktop-Status-Bar).
+
+> Internal applications and workplace systems are described at a high level only. I do not publish company source code, production data, credentials, network details, or confidential workflows.
+
+## Currently Building & Exploring
+
+- **Offline AI knowledge assistant:** exploring private document retrieval and troubleshooting workflows using local storage and PostgreSQL with pgvector.
+- **Backend engineering:** improving API structure, validation, database design, and maintainable application architecture.
+- **Workflow-focused applications:** building software that reduces repetitive work and improves operational visibility.
+- **Product design:** connecting usability, clear information architecture, and practical application behaviour.
 
 ## Technical Skills
 
 <div align="center">
 
-**Programming Languages**
+**Programming & Query Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -69,12 +104,14 @@ I enjoy understanding a problem from both the technical and user perspectives �
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![pgAdmin 4](https://img.shields.io/badge/pgAdmin_4-336791?style=flat-square&logo=postgresql&logoColor=white)
 
-**Development Tools & Version Control**
+**Development & Collaboration Tools**
 
-![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Sourcetree](https://img.shields.io/badge/Sourcetree-0052CC?style=flat-square&logo=sourcetree&logoColor=white)
+![Microsoft Teams](https://img.shields.io/badge/Microsoft_Teams-6264A7?style=flat-square&logo=microsoftteams&logoColor=white)
+![Synology Drive](https://img.shields.io/badge/Synology_Drive-0080FF?style=flat-square&logo=synology&logoColor=white)
 
 **UI/UX, Design & Creative Tools**
 
@@ -86,13 +123,11 @@ I enjoy understanding a problem from both the technical and user perspectives �
 ![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
 ![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)
 
-**Office & Productivity Tools**
+**Office & Documentation**
 
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white)
-![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=flat-square&logo=microsoftword&logoColor=white)
-![Microsoft Teams](https://img.shields.io/badge/Microsoft_Teams-6264A7?style=flat-square&logo=microsoftteams&logoColor=white)
-![Synology Drive](https://img.shields.io/badge/Synology_Drive-0080FF?style=flat-square&logo=synology&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white)
+![Word](https://img.shields.io/badge/Word-2B579A?style=flat-square&logo=microsoftword&logoColor=white)
 
 </div>
 
@@ -100,67 +135,37 @@ I enjoy understanding a problem from both the technical and user perspectives �
 
 Manufacturing Execution Systems (MES) · Warehouse Management Systems (WMS) · Inventory and Warehouse Management (iWMS) · SAP-integrated workflows · Enterprise application support
 
-**Core Competencies**
+## Experience & Community
 
-Software Development · System Analysis · API Development & Integration · Database Management · Application Troubleshooting · Workflow Analysis · UI/UX Design · Wireframing & Prototyping · Motion Graphics · Technical Documentation · IT Hardware & System Support
+- **Software Development & IT Systems Support** — developing internal tools, analysing application issues, and supporting enterprise workflows in a manufacturing IT environment.
+- **UI/UX Designer Intern — ParkQwik** — product and interface design work related to EV charging experiences.
+- **UI/UX Designer Intern — Least Action** — service-booking website and user experience design.
+- **UI/UX Design Mentor — Naan Mudhalvan Student Implementation Program** — supported student learning and case-study presentations.
+- **UI/UX Design Evaluator — Naan Mudhalvan / HCL GUVI Hackathon** — evaluated student interface design work.
 
-> I work with a range of technologies and tools across software development, database management, UI/UX design, creative production, and IT operations. My experience and proficiency vary depending on the technology and its practical application.
-
-## Selected Work & Areas of Focus
-
-These are selected projects and areas I have worked on or explored. Public source links will be added as the individual repositories are published.
-
-| Project / Area | What it focuses on | Technologies |
-|---|---|---|
-| **Nexora AI** | Concept and architecture for a private, offline work-troubleshooting assistant that can work with team knowledge documents. | Python, PostgreSQL, pgvector |
-| **Employee Portal** | Database-backed employee portal and internal application workflows. | Django, PostgreSQL |
-| **MES / Mini MES** | Manufacturing workflow and operational application development. | FastAPI, Python |
-| **ParkQwik** | EV charging discovery and user-focused product experiences. | UI/UX, Figma |
-| **Least Action** | Service-booking website and user journey design. | UI/UX, Web |
-| **NC IT Toolkit** | Internal productivity and document-oriented utility concepts. | Python, Web |
-
-> Some of the systems and projects I work with are internal or company-related. I do not publish confidential code, business data, credentials, or infrastructure details.
-
-## Design Portfolio
-
-My UI/UX and visual design work is available on [Behance](https://www.behance.net/rasithkhan16). For professional background and experience, connect with me on [LinkedIn](https://in.linkedin.com/in/rasithkhan).
-
-**Featured design work:** [Recreate Desktop Status Bar](https://www.behance.net/gallery/214077511/Recreate-Desktop-Status-Bar) — a desktop interface recreation focused on the status-bar component.
-
-## Mentoring & Community
-
-- Contributed as a UI/UX design evaluator for a Naan Mudhalvan / HCL GUVI hackathon.
-- Supported the Naan Mudhalvan Student Implementation Program as a UI/UX design mentor, guiding student learning and case-study presentations.
-
-## What I’m Exploring
-
-- Reliable backend architecture and API development.
-- Database design, data quality, and system integration.
-- Offline and privacy-conscious AI applications.
-- Better software documentation, testing, and maintainability.
-- Product thinking and accessible UI/UX.
-
-## GitHub Activity
+## Design Portfolio & Professional Network
 
 <div align="center">
 
-![Rasith's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rasith16&show_icons=true&hide_border=true&theme=transparent)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rasith16&layout=compact&hide_border=true&theme=transparent)
+[![Behance](https://img.shields.io/badge/Explore_My_Design_Work-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/rasithkhan16)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/rasithkhan)
 
 </div>
+
+## What Matters in My Work
+
+- Understand the problem before choosing the technology.
+- Build solutions that are practical, maintainable, and easy to use.
+- Keep data accuracy, security, and user experience in view.
+- Document work clearly so that others can understand and support it.
+- Keep learning through implementation, feedback, and iteration.
 
 ---
 
-## Connect
-
 <div align="center">
 
-[![Behance](https://img.shields.io/badge/Behance-View_Design_Work-1769FF?style=for-the-badge&logo=behance)](https://www.behance.net/rasithkhan16)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://in.linkedin.com/in/rasithkhan)
-[![GitHub](https://img.shields.io/badge/GitHub-View_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/Rasith16)
+**Thanks for visiting my profile.**
 
-</div>
+*Building useful software. Understanding systems. Designing better experiences.*
 
-<div align="center">
-  <sub>Focused on learning, building, and improving — one project at a time.</sub>
 </div>
