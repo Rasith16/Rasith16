@@ -56,7 +56,7 @@ A selection of software, workflow, and design work across backend development, e
 | **Employee Portal** | Employee-facing, database-backed web application | Project work |
 | **MES / Mini MES** | Manufacturing workflow application development | Project work |
 | **QR-Based Pickup Ordering** | QR menu and counter-collection ordering experience | Product planning |
-| **ParkQwik — Smart Parking App UX** | UX improvement case study covering onboarding, parking/EV loading experience, and referrals | UX case study |
+| **ParkQwik — Smart Parking App UX Analysis** | UX analysis and proposed improvements for onboarding, parking / EV loading feedback, and referrals | UI/UX case study |
 | **Desktop Status Bar** | Desktop interface recreation | Design portfolio |
 
 **Explore the project notes:** [PROJECTS.md](PROJECTS.md) — overview, focus areas, status, and technology context.
@@ -135,7 +135,7 @@ Manufacturing Execution Systems (MES) · Warehouse Management Systems (WMS) · I
 ## Experience & Community
 
 - **Software Developer & System Analyst — High Glory Footwear India Pvt. Ltd.** — developing internal applications, analysing operational workflows, checking application and database issues, and supporting enterprise systems in a manufacturing IT environment.
-- **UI/UX Designer Intern — ParkQwik Private Limited, Chennai** *(March–May 2025)* — worked on improving the smart parking app’s usability and interface, reviewing onboarding and feature discovery, parking / EV charging loading experience, and the referral journey.
+- **UI/UX Designer Intern — ParkQwik Private Limited, Chennai** *(March–May 2025)* — analysed the smart parking app’s user experience and proposed improvements to feature onboarding, parking / EV charging loading feedback, and the referral journey.
 - **UI/UX Design Mentor — Naan Mudhalvan Student Implementation Program** — supported students during a 12-day implementation programme, helping them learn UI/UX concepts and present case studies.
 - **UI/UX Design Evaluator — Naan Mudhalvan / HCL GUVI Hackathon** — contributed to evaluating student design work and user-focused problem-solving.
 - **IT Orientation & Knowledge Sharing** — support new joiners with IT policies, application workflows, and basic troubleshooting practices.
