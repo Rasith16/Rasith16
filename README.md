@@ -136,7 +136,7 @@ Manufacturing Execution Systems (MES) · Warehouse Management Systems (WMS) · I
 
 - **Software Developer & System Analyst — High Glory Footwear India Pvt. Ltd.** — developing internal applications, analysing operational workflows, checking application and database issues, and supporting enterprise systems in a manufacturing IT environment.
 - **UI & UX Designer Intern — ParkQwik Private Limited, Chennai** *(March–May 2025)* — worked on smart-parking app experiences, including the EV Charging Locator and FASTag recharge reminder flows, with a focus on user journeys and interface usability.
-- **UI & UX Designer Intern — Least Action** *(5 April–5 July 2025)* — contributed to a service-booking website, focusing on user flows, wireframes, and interface design.
+- **UI & UX Designer Intern — Least Action, Vellore (On-site)** *(5 April–5 July 2025)* — contributed to a service-booking website, focusing on user flows, wireframes, and interface design.
 - **UI/UX Design Mentor — Naan Mudhalvan Student Implementation Program** — supported students during a 12-day implementation programme, helping them learn UI/UX concepts and present case studies.
 - **UI/UX Design Evaluator — Naan Mudhalvan / HCL GUVI Hackathon** — contributed to evaluating student design work and user-focused problem-solving.
 - **IT Orientation & Knowledge Sharing** — support new joiners with IT policies, application workflows, and basic troubleshooting practices.
