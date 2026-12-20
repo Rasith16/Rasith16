@@ -44,36 +44,32 @@ My development work includes Python-based backend applications, APIs, database-d
 | **Creative Production** | Motion graphics, video editing, presentation visuals, and communication assets |
 | **IT Operations** | Hardware and system support, technical documentation, and enterprise application support |
 
-## Featured Projects
+## Portfolio Highlights
 
-These projects represent application development, product design, and technical problem-solving work. Some are personal concepts or internal projects, so public source code is shared only when it is appropriate to do so.
+A selection of software, workflow, and design work across backend development, enterprise applications, and UI/UX.
 
-### Software & Application Development
-
-| Project | Overview | Technologies / Focus |
+| Project | Focus | Status |
 |---|---|---|
-| **Nexora AI** | Architecture for a private, offline troubleshooting assistant that can help a team search its internal knowledge documents. | Python, PostgreSQL, pgvector, local AI workflows |
-| **Employee Portal** | Employee-focused web application with database-backed workflows. | Django, PostgreSQL |
-| **MES / Mini MES** | Manufacturing workflow and operational application development. | Python, FastAPI, database integration |
-| **NC IT Toolkit / SmartPDF Studio** | Internal productivity and document utility concepts, including offline document workflows. | Python, application tooling |
+| **Nexora AI** | Private, offline work-troubleshooting and knowledge assistant | Architecture / planning |
+| **Employee Portal** | Employee-facing, database-backed web application | Project work |
+| **MES / Mini MES** | Manufacturing workflow application development | Project work |
+| **NC IT Toolkit / SmartPDF Studio** | Productivity and document utility concepts | Project work |
+| **QR-Based Pickup Ordering** | QR menu and counter-collection ordering experience | Product planning |
+| **ParkQwik** | EV charging discovery and recharge-reminder experiences | UI/UX internship |
+| **Least Action** | Service-booking website and user journey | UI/UX internship |
+| **Desktop Status Bar** | Desktop interface recreation | Design portfolio |
 
-### Product & UI/UX Design
+**Explore the project notes:** [PROJECTS.md](PROJECTS.md) — overview, focus areas, status, and technology context.
 
-| Project | Overview | Focus |
-|---|---|---|
-| **ParkQwik** | EV charging discovery and related product experiences. | UX flows, interface design, product thinking |
-| **Least Action** | Service-booking website and booking experience. | UX structure, wireframes, UI design |
-| **Desktop Status Bar** | Recreation of a desktop status-bar interface. | Interface design, visual detail |
+**Design work:** [Behance portfolio](https://www.behance.net/rasithkhan16).
 
-See my [Behance portfolio](https://www.behance.net/rasithkhan16) for design work. One publicly indexed project is [Recreate Desktop Status Bar](https://www.behance.net/gallery/214077511/Recreate-Desktop-Status-Bar).
-
-> Internal applications and workplace systems are described at a high level only. I do not publish company source code, production data, credentials, network details, or confidential workflows.
+> Some application work was completed in internal or workplace environments. Only approved, non-confidential material should be published publicly.
 
 ## Currently Building & Exploring
 
-- **Offline AI knowledge assistant:** exploring private document retrieval and troubleshooting workflows using local storage and PostgreSQL with pgvector.
-- **Backend engineering:** improving API structure, validation, database design, and maintainable application architecture.
-- **Workflow-focused applications:** building software that reduces repetitive work and improves operational visibility.
+- **Nexora AI:** planning a private, offline troubleshooting assistant using local document retrieval and PostgreSQL with pgvector.
+- **QR-based pickup ordering:** shaping a single-business QR menu and order flow for pickup / counter collection in INR.
+- **Backend engineering:** strengthening API structure, validation, database design, and maintainable application architecture.
 - **Product design:** connecting usability, clear information architecture, and practical application behaviour.
 
 ## Technical Skills
@@ -138,17 +134,12 @@ Manufacturing Execution Systems (MES) · Warehouse Management Systems (WMS) · I
 
 ## Experience & Community
 
-- **Software Development & IT Systems Support** — developing internal tools, analysing application issues, and supporting enterprise workflows in a manufacturing IT environment.
-- **UI/UX Designer Intern — ParkQwik** — product and interface design work related to EV charging experiences.
-- **UI/UX Designer Intern — Least Action** — service-booking website and user experience design.
-- **UI/UX Design Mentor — Naan Mudhalvan Student Implementation Program** — supported student learning and case-study presentations.
-- **UI/UX Design Evaluator — Naan Mudhalvan / HCL GUVI Hackathon** — evaluated student interface design work.
-
-## Professional Learning
-
-- **Using AI Tools for UX Design** — LinkedIn Learning (February 2025).
-- **Canva** — GUVI Geek Networks, IITM Research Park (January 2025).
-- **Google Analytics Certification** — Google Digital Academy / Skillshop (issued January 2025; credential validity ended January 2026).
+- **Software Development & IT Systems Support** — working across internal application development, application troubleshooting, database checks, and enterprise workflow support in a manufacturing IT environment.
+- **UI/UX Designer Intern — ParkQwik** *(March–May 2025)* — contributed to product experiences around EV charging discovery and FASTag recharge reminders.
+- **UI/UX Designer Intern — Least Action** *(April–July 2025)* — worked on a service-booking website and its user journey.
+- **UI/UX Design Mentor — Naan Mudhalvan Student Implementation Program** — supported students during a 12-day implementation programme, helping them learn UI/UX concepts and present case studies.
+- **UI/UX Design Evaluator — Naan Mudhalvan / HCL GUVI Hackathon** — contributed to evaluating student design work and user-focused problem-solving.
+- **IT Orientation & Knowledge Sharing** — support new joiners with IT policies, application workflows, and basic troubleshooting practices.
 
 ## Design Portfolio & Professional Network
 
