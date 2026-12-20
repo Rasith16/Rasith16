@@ -34,14 +34,6 @@ A manufacturing-focused application project involving workflow-oriented modules 
 
 **Technology focus:** Python, FastAPI, database-backed application development.
 
-### NC IT Toolkit & SmartPDF Studio
-
-**Status:** Internal utility and offline-tool projects
-
-A collection of productivity concepts, including document utilities and an offline-oriented PDF toolkit. The focus is on practical tools that can support everyday IT and document workflows.
-
-**Technology focus:** Python, local application tooling, document workflows.
-
 ### QR-Based Food Ordering Platform
 
 **Status:** Product concept and implementation planning
@@ -59,14 +51,6 @@ A single-business ordering experience designed around QR-based menu access and p
 Worked on product experience concepts related to EV charging discovery and FASTag recharge reminders.
 
 **Design focus:** User flows, information hierarchy, mobile product experience, and interface design.
-
-### Least Action
-
-**Role:** UI/UX Designer Intern · April–July 2025
-
-Worked on a service-booking website experience, focusing on the flow between discovering a service and making a booking.
-
-**Design focus:** Service discovery, booking journey, wireframes, and interface design.
 
 ### Desktop Status Bar
 
