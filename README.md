@@ -12,8 +12,7 @@
 Building practical software, analysing systems, and designing clear digital experiences.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Rasith16-181717?style=flat-square&logo=github)](https://github.com/Rasith16)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/)
-[![Location](https://img.shields.io/badge/Location-India-138808?style=flat-square)](#)
+![Location](https://img.shields.io/badge/Location-India-138808?style=flat-square)
 
 </div>
 
