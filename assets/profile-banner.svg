@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
+<title id="title">Rasith Khan — Software Developer, System Analyst, UI/UX Designer</title>
+<desc id="desc">Dark navy technology banner with cyan accents, code and interface illustrations.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061425"/><stop offset=".55" stop-color="#020914"/><stop offset="1" stop-color="#071d33"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00c8ff"/><stop offset="1" stop-color="#0877ff"/></linearGradient>
+  <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00c8ff" stop-opacity=".05"/><stop offset=".5" stop-color="#00c8ff" stop-opacity=".65"/><stop offset="1" stop-color="#0077ff" stop-opacity=".08"/></linearGradient>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#1c4770" stroke-opacity=".25" stroke-width="1"/></pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1500" height="500" rx="24" fill="url(#bg)"/>
+<rect width="1500" height="500" rx="24" fill="url(#grid)"/>
+<path d="M0 70C180 12 275 12 420 0M0 105C200 35 295 48 440 0M0 140C170 75 310 62 470 0" fill="none" stroke="url(#wave)" stroke-width="3"/>
+<path d="M1090 500C1230 360 1320 400 1500 300M1140 500C1280 365 1380 422 1500 345M1200 500C1320 410 1400 445 1500 390" fill="none" stroke="url(#wave)" stroke-width="3"/>
+<g opacity=".82" stroke="#00bfff" fill="none">
+  <rect x="66" y="170" width="205" height="150" rx="14" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M66 202H271" stroke-opacity=".55"/><circle cx="88" cy="187" r="5" fill="#00c8ff"/><circle cx="108" cy="187" r="5" fill="#00c8ff"/><circle cx="128" cy="187" r="5" fill="#00c8ff"/>
+  <path d="M105 245l-22 17 22 17M138 279l24-34M182 245h48M182 267h35M182 289h57" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1224" y="162" width="210" height="172" rx="14" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M1224 196h210" stroke-opacity=".55"/><circle cx="1246" cy="180" r="5" fill="#00c8ff"/><circle cx="1266" cy="180" r="5" fill="#00c8ff"/><circle cx="1286" cy="180" r="5" fill="#00c8ff"/>
+  <rect x="1250" y="218" width="158" height="65" rx="7" fill="#0877ff" fill-opacity=".12"/>
+  <path d="M1262 265l28-27 25 19 23-16 27 24M1250 300h88M1250 316h61" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1401 285l22 30-14-2-7 14-7-2 7-14-11-5z" fill="#00c8ff" stroke="none"/>
+</g>
+<g fill="#00c8ff" opacity=".7"><circle cx="350" cy="90" r="5"/><circle cx="420" cy="50" r="4"/><circle cx="485" cy="104" r="5"/><circle cx="1040" cy="74" r="5"/><circle cx="1105" cy="35" r="4"/><circle cx="1170" cy="92" r="5"/></g>
+<g stroke="#078be8" stroke-opacity=".55" stroke-width="2" fill="none"><path d="M350 90l70-40 65 54M1040 74l65-39 65 57"/></g>
+<text x="750" y="225" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="5" text-anchor="middle">RASITH <tspan fill="#00c8ff">KHAN</tspan></text>
+<path d="M465 255H1035" stroke="url(#accent)" stroke-width="5" filter="url(#glow)"/>
+<text x="750" y="315" fill="#eaf5ff" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="600" letter-spacing="2" text-anchor="middle">SOFTWARE DEVELOPER  |  SYSTEM ANALYST  |  UI/UX DESIGNER</text>
+<text x="750" y="365" fill="#83b8d8" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="1.5" text-anchor="middle">BUILDING PRACTICAL SOFTWARE · ANALYSING SYSTEMS · DESIGNING EXPERIENCES</text>
+</svg>
