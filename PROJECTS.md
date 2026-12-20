@@ -51,24 +51,32 @@ A QR-based ordering platform for a single food business. Customers can browse th
 
 ## Product & UI/UX Design
 
-### ParkQwik — Smart Parking App UX Improvement
+### ParkQwik — Smart Parking App UX Analysis
 
-**Project type:** UI/UX case study
+**Project type:** UI/UX internship case study · March–May 2025
 
-A UX improvement case study for ParkQwik, a smart parking app that helps users discover and book parking spaces, with related services including EV charging, valet parking, and FASTag recharge.
+ParkQwik is a smart parking app that helps users find and book parking spaces. The product also includes services such as EV charging, valet parking, and FASTag recharge.
 
-**Problems explored**
-- **Onboarding and feature discovery:** New users needed clearer guidance to understand the app’s services and key actions.
-- **Parking and EV loading experience:** Delays while loading parking and EV charging information needed clearer progress feedback and a smoother experience.
-- **Referral journey:** The referral option needed a more visible entry point and a clearer way to understand, copy, and share referral details.
+**UX areas analysed**
 
-**Design recommendations**
-- Introduce guided onboarding, contextual tooltips, and clearer feature explanations.
-- Improve loading states with visible progress and feedback during location-based searches.
-- Create a dedicated referral experience with clear instructions and share actions.
-- Use RICE prioritisation to compare improvement opportunities and identify useful product measures, including parking sessions, booking conversion, repeat bookings, and new-user adoption.
+1. **Onboarding and feature discovery**
+   - Identified that the existing introduction did not adequately guide new users through the app’s features.
+   - Proposed an interactive onboarding tutorial, contextual tooltips, and more visible introductory guidance.
 
-**Design focus:** UX analysis, onboarding, information architecture, user flows, wireframing, loading states, referral experience, and feature prioritisation.
+2. **Parking and EV charging loading experience**
+   - Identified delays when users load nearby parking and EV charging information.
+   - Proposed clearer loading indicators and progress feedback. The assignment also recommended technical options such as backend optimisation and caching; these are recommendations, not claims of implementation.
+
+3. **Referral journey**
+   - Identified that the referral entry point was unclear and the referral flow could confuse users.
+   - Proposed a dedicated referral section with clear instructions, a prominent link, reward details, and easy sharing options.
+
+**Prioritisation and measurement**
+
+- Compared the proposed improvements using a RICE-style prioritisation exercise.
+- Identified product measures such as parking sessions, active users, booking conversion, repeat bookings, and new-user adoption.
+
+**Design focus:** UX analysis, onboarding, information architecture, user flows, loading-state feedback, referral wireframes, feature prioritisation, and product metrics.
 
 ### Desktop Status Bar
 
