@@ -7,7 +7,9 @@
 
 # Rasith Khan
 
-### Software Developer · System Analyst · UI/UX Designer
+### Software Developer · System Analyst
+
+**Additional strength:** UI/UX Design & Creative Production
 
 I build practical software, analyse workflows and systems, and design digital experiences that solve real problems.
 
@@ -21,7 +23,7 @@ I build practical software, analyse workflows and systems, and design digital ex
 
 ## About Me
 
-I work across software development, system analysis, IT operations, and UI/UX design. My focus is on understanding how a process works, identifying the problem behind it, and building or improving a solution that is useful for the people who depend on it.
+I’m a software developer and system analyst with a background in UI/UX design and creative production. I work across application development, operational systems, and user experience—understanding how a process works, identifying the problem behind it, and building or improving solutions that are useful for the people who depend on them.
 
 My development work includes Python-based backend applications, APIs, database-driven tools, and internal workflow solutions. Alongside engineering, I bring a design perspective through interface design, prototyping, visual communication, and video editing.
 
@@ -134,7 +136,7 @@ Manufacturing Execution Systems (MES) · Warehouse Management Systems (WMS) · I
 
 ## Experience & Community
 
-- **Software Development & IT Systems Support** — working across internal application development, application troubleshooting, database checks, and enterprise workflow support in a manufacturing IT environment.
+- **Software Developer & System Analyst — High Glory Footwear India Pvt. Ltd.** — developing internal applications, analysing operational workflows, checking application and database issues, and supporting enterprise systems in a manufacturing IT environment.
 - **UI/UX Designer Intern — ParkQwik** *(March–May 2025)* — contributed to product experiences around EV charging discovery and FASTag recharge reminders.
 - **UI/UX Designer Intern — Least Action** *(April–July 2025)* — worked on a service-booking website and its user journey.
 - **UI/UX Design Mentor — Naan Mudhalvan Student Implementation Program** — supported students during a 12-day implementation programme, helping them learn UI/UX concepts and present case studies.
