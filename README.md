@@ -1,3 +1,10 @@
+<!-- Profile Banner -->
+<div align="center">
+  <img src="assets/profile-banner.svg" alt="Rasith Khan — Software Developer, System Analyst, UI/UX Designer" width="100%" />
+</div>
+
+---
+
 <!--
   Rasith Khan | GitHub Profile
   Keep project claims factual and link only repositories that are public.
