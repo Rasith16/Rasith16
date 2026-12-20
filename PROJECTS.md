@@ -51,11 +51,24 @@ A QR-based ordering platform for a single food business. Customers can browse th
 
 ## Product & UI/UX Design
 
-### ParkQwik
+### ParkQwik — Smart Parking App UX Improvement
 
-A product experience focused on EV charging discovery and FASTag recharge reminders.
+**Project type:** UI/UX case study
 
-**Design focus:** User flows, information architecture, mobile interface design, and product experience.
+A UX improvement case study for ParkQwik, a smart parking app that helps users discover and book parking spaces, with related services including EV charging, valet parking, and FASTag recharge.
+
+**Problems explored**
+- **Onboarding and feature discovery:** New users needed clearer guidance to understand the app’s services and key actions.
+- **Parking and EV loading experience:** Delays while loading parking and EV charging information needed clearer progress feedback and a smoother experience.
+- **Referral journey:** The referral option needed a more visible entry point and a clearer way to understand, copy, and share referral details.
+
+**Design recommendations**
+- Introduce guided onboarding, contextual tooltips, and clearer feature explanations.
+- Improve loading states with visible progress and feedback during location-based searches.
+- Create a dedicated referral experience with clear instructions and share actions.
+- Use RICE prioritisation to compare improvement opportunities and identify useful product measures, including parking sessions, booking conversion, repeat bookings, and new-user adoption.
+
+**Design focus:** UX analysis, onboarding, information architecture, user flows, wireframing, loading states, referral experience, and feature prioritisation.
 
 ### Desktop Status Bar
 
