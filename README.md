@@ -55,10 +55,8 @@ A selection of software, workflow, and design work across backend development, e
 | **Nexora AI** | Private, offline work-troubleshooting and knowledge assistant | Architecture / planning |
 | **Employee Portal** | Employee-facing, database-backed web application | Project work |
 | **MES / Mini MES** | Manufacturing workflow application development | Project work |
-| **NC IT Toolkit / SmartPDF Studio** | Productivity and document utility concepts | Project work |
 | **QR-Based Pickup Ordering** | QR menu and counter-collection ordering experience | Product planning |
 | **ParkQwik** | EV charging discovery and recharge-reminder experiences | UI/UX internship |
-| **Least Action** | Service-booking website and user journey | UI/UX internship |
 | **Desktop Status Bar** | Desktop interface recreation | Design portfolio |
 
 **Explore the project notes:** [PROJECTS.md](PROJECTS.md) — overview, focus areas, status, and technology context.
