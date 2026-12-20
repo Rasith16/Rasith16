@@ -30,6 +30,7 @@ My development work includes Python-based backend applications, APIs, database-d
 - Investigating application issues, data inconsistencies, and system integration problems.
 - Designing user flows, wireframes, and interfaces with **Figma** and **Adobe XD**.
 - Supporting IT operations and enterprise applications in a manufacturing environment.
+- Helping onboard new joiners through IT policy and application-workflow orientation.
 - Sharing UI/UX knowledge through student mentoring and design evaluation.
 
 ## What I Work On
@@ -142,6 +143,12 @@ Manufacturing Execution Systems (MES) · Warehouse Management Systems (WMS) · I
 - **UI/UX Designer Intern — Least Action** — service-booking website and user experience design.
 - **UI/UX Design Mentor — Naan Mudhalvan Student Implementation Program** — supported student learning and case-study presentations.
 - **UI/UX Design Evaluator — Naan Mudhalvan / HCL GUVI Hackathon** — evaluated student interface design work.
+
+## Professional Learning
+
+- **Using AI Tools for UX Design** — LinkedIn Learning (February 2025).
+- **Canva** — GUVI Geek Networks, IITM Research Park (January 2025).
+- **Google Analytics Certification** — Google Digital Academy / Skillshop (issued January 2025; credential validity ended January 2026).
 
 ## Design Portfolio & Professional Network
 
