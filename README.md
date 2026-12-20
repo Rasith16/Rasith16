@@ -1,365 +1,116 @@
-
-# 👋 Hello, I'm **Rasithkhan A**
-
-<div align="center">
-  
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=🛡️+UI+%7C+UX+Expert;💻+Full+Stack+Developer;🚀+Technology+Creator" alt="Typing SVG" />
-
-  <!-- Profile Views Counter -->
- <!-- <img src="" alt="Profile Views" /> -->
-</div>
-
-</p>
-  <p style="overflow: hidden; padding: 20px;">
-  <img src="images/rasith%20khan%20.jpg" align="right" alt="Profile Views" width="220" style="margin-left: 20px;" />
- 
-</p>
-&nbsp;  
-&nbsp;
-<br>
-
-
-- 🛡️ **UI & UX**  
-- 💻 **Technology Creator**  
-- 🔍 **AutoNest**  
-- 🌟 **Innovative Technology Professional**
-
-<br>
-## 📊 **Professional Statistics**
-
-<div align="center">
-  
-  <!-- Achievement Badges -->
-  <img src="https://img.shields.io/badge/Apps_Created-39+-00F7FF?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Websites_Developed-86+-FF6B6B?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hacking_Projects-103+-4ECDC4?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Research_Technologies-80+-FFE66D?style=for-the-badge&logo=researchgate&logoColor=white" />
-  
-</div>
-
-
-#### 🎖️ **Achievement Breakdown**
-```mermaid
-pie title 🏆 Professional Achievements
-    "🐞 Color Bugs (5+)"         : 650
-    "🏅 Awards (40+)"             : 200
-    "📜 Patents (3+)"            : 150
-    "🧠 Research Papers (155)"     : 320 
-```
-
-
-</div>
-
-## 🛠️ **Technology Arsenal**
+<!--
+  Rasith Khan | GitHub Profile
+  Keep project claims factual and link only repositories that are public.
+-->
 
 <div align="center">
 
+# Rasith Khan
 
+### Software Developer · System Analyst · UI/UX Designer
 
-### 💻 **Development Technologies**
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D" />
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Kubernetes-326ce5.svg?&style=for-the-badge&logo=kubernetes&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" />
+Building practical software, analysing systems, and designing clear digital experiences.
 
-### � **Mobile Development**
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-<img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white" />
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white" />
-<img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" />
-<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />
-<img src="https://img.shields.io/badge/Xcode-007ACC?style=for-the-badge&logo=Xcode&logoColor=white" />
-
-### �🚀 **Future Technologies**
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white" />
-<img src="https://img.shields.io/badge/Artificial_Intelligence-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-<img src="https://img.shields.io/badge/Virtual_Reality-1C1C1C?style=for-the-badge&logo=oculus&logoColor=white" />
-<img src="https://img.shields.io/badge/Augmented_Reality-FF6B6B?style=for-the-badge&logo=arcore&logoColor=white" />
-<img src="https://img.shields.io/badge/Blockchain-121D33?style=for-the-badge&logo=blockchain.com&logoColor=white" />
-<img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=Ethereum&logoColor=white" />
-<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" />
-<img src="https://img.shields.io/badge/IoT-0066CC?style=for-the-badge&logo=internetofthings&logoColor=white" />
-<img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=Raspberry%20Pi&logoColor=white" />
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" />
-<img src="https://img.shields.io/badge/Quantum_Computing-6929C4?style=for-the-badge&logo=qiskit&logoColor=white" />
-<img src="https://img.shields.io/badge/Edge_Computing-FF9500?style=for-the-badge&logo=edgeimpulse&logoColor=white" />
+[![GitHub](https://img.shields.io/badge/GitHub-Rasith16-181717?style=flat-square&logo=github)](https://github.com/Rasith16)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/)
+[![Location](https://img.shields.io/badge/Location-India-138808?style=flat-square)](#)
 
 </div>
-
-## 🏆 **Featured Projects**
-
-<div align="center">
-  
-  <!-- Project Cards with animations -->
-  <table>
-    <tr>
-      <td width="50%">
-        <h3 align="center">🐺 Wolf-Deduction App</h3>
-        <div align="center">
-          <img src="https://img.shields.io/badge/Status-Live-success?style=for-the-badge" />
-          <img src="https://img.shields.io/badge/Rating-4.8⭐-yellow?style=for-the-badge" />
-          <br><br>
-          <p><strong>🚀 Features:</strong></p>
-          <p>✅ Real-time Deductions<br>
-          ✅ 100% Accurate Results<br>
-          ✅ Modern UI Design<br>
-          ✅ Enhanced Security</p>
-        </div>
-      </td>
-      <td width="50%">
-        <h3 align="center">💬 SecureChat Messenger</h3>
-        <div align="center">
-          <img src="https://img.shields.io/badge/Status-Beta-orange?style=for-the-badge" />
-          <img src="https://img.shields.io/badge/Downloads-19K+-blue?style=for-the-badge" />
-          <br><br>
-          <p><strong>🔐 Features:</strong></p>
-          <p>🔒 End-to-End Encryption<br>
-          📞 Voice Calls<br>
-          🌐 Auto Translation<br>
-          🔐 Biometric Auth</p>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%">
-        <h3 align="center">🔍 CyberWolf Scanner</h3>
-        <div align="center">
-          <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
-          <img src="https://img.shields.io/badge/Success_Rate-92%-green?style=for-the-badge" />
-          <br><br>
-          <p><strong>🛡️ Features:</strong></p>
-          <p>🎯 Threat Detection<br>
-          ⚡ Auto Response<br>
-          📊 Analytics Dashboard<br>
-          🔧 Custom Exploits</p>
-        </div>
-      </td>
-      <td width="50%">
-        <h3 align="center">🤖 AI Security Suite</h3>
-        <div align="center">
-          <img src="https://img.shields.io/badge/Status-Development-yellow?style=for-the-badge" />
-          <img src="https://img.shields.io/badge/Patents-10+-purple?style=for-the-badge" />
-          <br><br>
-          <p><strong>🧠 Features:</strong></p>
-          <p>🤖 AI-Powered Analysis<br>
-          🔮 Predictive Security<br>
-          📈 Pattern Recognition<br>
-          🛡️ Automated Defense</p>
-        </div>
-      </td>
-    </tr>
-  </table>
-
-</div>
-
-
-
-
-
-### 📈 **UI & UX Project Success Metrics**
-
-| Category | Projects | Success Rate | User Rating | Downloads |
-|----------|----------|--------------|-------------|-----------|
-| 📱 Mobile Apps | 39+ | 96% | 4.8/5 ⭐ | 19K+ |
-| 🌐 Websites | 86+ | 99% | 4.9/5 ⭐ | 7K+ Users |
-| 🔒 Security Tools | 103+ | 92% | 4.7/5 ⭐ | 500+ Issues Fixed |
-| 🚀 Future Tech | 20+ | 85% | 4.6/5 ⭐ | 10+ Patents |
-
-</div>
-</p>
-  <p style="overflow: hidden; padding: 20px;">
-  <img src="bg/5741174.jpg" align="left" alt="Profile Views" width="220" style="margin-right: 20px;" />
- 
-</p>
-
-
-## 🎨 **GitHub Activity Graph**
-
-<div align="center">
-
-  <!-- GitHub Snake Animation -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tamilselvan-S-Cyber-Security/Tamilselvan-S-Cyber-Security/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tamilselvan-S-Cyber-SecurityTamilselvan-S-Cyber-Security/output/github-snake.svg" />
-    
-  </picture>
-
-  <!-- GitHub Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tamilselvan-S-Cyber-Security&theme=tokyo-night&bg_color=0D1117&color=00F7FF&line=00F7FF&point=ffffff&area=true&hide_border=true" width="100%"/>
-
-  <!-- GitHub Streak Stats -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tamilselvan-S-Cyber-Security&theme=tokyonight&hide_border=true&background=0D1117&stroke=00F7FF&ring=00F7FF&fire=FF6B6B&currStreakLabel=00F7FF" />
-
-</div>
-
-## 🏅 **Achievements & Certifications**
-
-<div align="center">
-
-  <!-- Trophy Display -->
-  <img src="https://github-profile-trophy.vercel.app/?username=Tamilselvan-S-Cyber-Security&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" />
-
-  ### 🎖️ **Professional Certifications**
-
-  <img src="https://img.shields.io/badge/CEH-Certified_Ethical_Hacker-red?style=for-the-badge&logo=eccouncil&logoColor=white" />
-  <img src="https://img.shields.io/badge/OSCP-Offensive_Security-black?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/CISSP-Security_Professional-blue?style=for-the-badge&logo=isc2&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-Cloud_Security-orange?style=for-the-badge&logo=amazon&logoColor=white" />
-
-</div>
-
-
-
-## 📱 **Mobile & Web Development Portfolio**
-
-<div align="center">
-
-### 📊 **Development Statistics**
-
-```mermaid
-pie title Development Focus Areas
-    "Security Apps (45%)" : 45
-    "Web Applications (30%)" : 30
-    "Mobile Apps (15%)" : 15
-    "Research Tools (10%)" : 10
-```
-
-### 🏆 **Notable Achievements**
-
-| Achievement | Count | Impact |
-|-------------|-------|--------|
-| 🏆 Awards Won | 20+ | Industry Recognition |
-| 📜 Patents Filed | 10+ | Innovation Leadership |
-| 🐛 Bugs Fixed | 500+ | Security Enhancement |
-| 👥 Users Served | 26K+ | Community Impact |
-| 🔬 Research Papers | 15+ | Academic Contribution |
-
-</div>
-
-## 🔥 **Current Focus Areas**
-
-<div align="center">
-
-### 🎯 **2024 Goals & Progress**
-
-```mermaid
-gantt
-    title 📅 2024–2025 Development Roadmap
-    dateFormat  YYYY-MM-DD
-    axisFormat  %b %Y
-
-    section 🔐 Security Research
-    Advanced AI Security        :active, ai-sec, 2024-01-01, 2025-12-31
-    Quantum Cryptography        :quantum, 2024-06-01, 2025-12-31
-
-    section 💻 Development
-    Mobile Security Suite       :mobile, 2024-03-01, 2025-08-31
-    Web3 Security Tools         :web3, 2024-04-01, 2025-11-30
-    Red Team Toolkit            :redteam, 2025-06-01, 2025-12-01
-
-    section 🎓 Education
-    Cybersecurity Degree        :degree, 2023-06-01, 2027-05-31
-    Offensive Security Training :oscp, 2025-07-01, 2025-10-31
-```
-
-
-### 🚀 **Innovation Pipeline**
-
-<img src="https://img.shields.io/badge/AI_Security_Platform-In_Development-yellow?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Quantum_Crypto_Suite-Research_Phase-blue?style=for-the-badge&logo=qiskit&logoColor=white" />
-<img src="https://img.shields.io/badge/VR_Security_Training-Beta_Testing-orange?style=for-the-badge&logo=oculus&logoColor=white" />
-<img src="https://img.shields.io/badge/Blockchain_Auditor-Production-green?style=for-the-badge&logo=ethereum&logoColor=white" />
-
-</div>
-
-## 🌐 **Connect & Collaborate**
-
-<div align="center">
-
-### 📬 **Get In Touch**
-
-<a href="mailto:tamilselvan637986@gmail.com">
-  <img src="https://img.shields.io/badge/Email-tamilselvan637986@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="tel:+916379869678">
-  <img src="https://img.shields.io/badge/Phone-+91_6379869678-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-</a>
-
-<a href="https://tamilselvan-portfolio-s.web.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Live_Website-FF5722?style=for-the-badge&logo=firefox&logoColor=white" />
-</a>
-
-<a href="https://linkedin.com/in/tamilselvan-s">
-  <img src="https://img.shields.io/badge/LinkedIn-Professional_Network-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-### 🌍 **Location**
-<img src="https://img.shields.io/badge/Chennai-Tamil_Nadu,_India-FF9800?style=for-the-badge&logo=googlemaps&logoColor=white" />
-
-### 💼 **Open for Opportunities**
-
-<img src="https://img.shields.io/badge/Freelance-Available-success?style=for-the-badge&logo=upwork&logoColor=white" />
-<img src="https://img.shields.io/badge/Collaboration-Open-blue?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Consulting-Available-purple?style=for-the-badge&logo=consultant&logoColor=white" />
-
-</div>
-
-## 📈 **Real-time Metrics**
-
-<div align="center">
-
-  <!-- Visitor Counter -->
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Tamilselvan-S-Cyber-Security.Tamilselvan-S-Cyber-Security&left_color=gray&right_color=blue&left_text=Profile%20Visitors" />
-
-  <!-- GitHub Followers -->
-  <img src="https://img.shields.io/github/followers/Tamilselvan-S-Cyber-Security?label=GitHub%20Followers&style=social" />
-
-  <!-- GitHub Stars -->
-  <img src="https://img.shields.io/github/stars/Tamilselvan-S-Cyber-Security?affiliations=OWNER%2CCOLLABORATOR&label=Total%20Stars&style=social" />
-
-  <br><br>
-
-  <!-- Touch to Navigate Link -->
-  <a href="https://tamilselvan-portfolio-s.web.app" target="_blank" style="text-decoration:none;">
-    <img src="https://img.shields.io/badge/🔗%20Touch%20to%20Navigate-Portfolio-blue?style=for-the-badge&logo=google-chrome" alt="Navigate Button" />
-  </a>
-
-</div>
-
 
 ---
 
+## About
+
+I’m a software developer and system analyst with an interest in building useful applications and improving the way people work with technology. My experience spans internal web application development, database-backed systems, application troubleshooting, workflow analysis, and UI/UX design.
+
+I enjoy understanding a problem from both the technical and user perspectives — from analysing a workflow and its data to building a practical solution.
+
+- Developing backend services and internal web applications with **Python**, **FastAPI**, and **Django**.
+- Working with relational databases including **PostgreSQL** and **MySQL**.
+- Analysing application behaviour, data inconsistencies, and system integration issues.
+- Creating user-centred interfaces and prototypes with **Figma**.
+- Exploring practical applications of AI-assisted development and offline AI tools.
+
+## Technology
+
 <div align="center">
 
-### 🎨 **[Rasithkhan A] Footer**
+**Languages**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Thanks%20for%20Visiting!&fontSize=32&fontColor=fff&animation=fadeIn&fontAlignY=65"/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
+**Backend & Web**
 
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Databases & Tools**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+**Design**
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
+![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
+![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
 
 </div>
-<dev align="center">
-<img alt="github-snake" src="https://github.com/Tamilselvan-S-Cyber-Security/Tamilselvan-S-Cyber-Security/blob/main/svg/github-snake-dark.svg" />
-</dev>
+
+## Selected Work & Areas of Focus
+
+These are selected projects and areas I have worked on or explored. Public source links will be added as the individual repositories are published.
+
+| Project / Area | What it focuses on | Technologies |
+|---|---|---|
+| **Nexora AI** | Concept and architecture for a private, offline work-troubleshooting assistant that can work with team knowledge documents. | Python, PostgreSQL, pgvector |
+| **Employee Portal** | Database-backed employee portal and internal application workflows. | Django, PostgreSQL |
+| **MES / Mini MES** | Manufacturing workflow and operational application development. | FastAPI, Python |
+| **ParkQwik** | EV charging discovery and user-focused product experiences. | UI/UX, Figma |
+| **Least Action** | Service-booking website and user journey design. | UI/UX, Web |
+| **NC IT Toolkit** | Internal productivity and document-oriented utility concepts. | Python, Web |
+
+> Some of the systems and projects I work with are internal or company-related. I do not publish confidential code, business data, credentials, or infrastructure details.
+
+## What I’m Exploring
+
+- Reliable backend architecture and API development.
+- Database design, data quality, and system integration.
+- Offline and privacy-conscious AI applications.
+- Better software documentation, testing, and maintainability.
+- Product thinking and accessible UI/UX.
+
+## GitHub Activity
+
+<div align="center">
+
+![Rasith's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rasith16&show_icons=true&hide_border=true&theme=transparent)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rasith16&layout=compact&hide_border=true&theme=transparent)
+
+</div>
+
+---
+
+## Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-View_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/Rasith16)
+
+</div>
+
+<div align="center">
+  <sub>Focused on learning, building, and improving — one project at a time.</sub>
+</div>
