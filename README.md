@@ -74,12 +74,12 @@ I enjoy understanding a problem from both the technical and user perspectives 鈥
 
 **Development Tools & Version Control**
 
+![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Sourcetree](https://img.shields.io/badge/Sourcetree-0052CC?style=flat-square&logo=sourcetree&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-**UI/UX & Creative Tools**
+**UI/UX, Design & Creative Tools**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Adobe XD](https://img.shields.io/badge/Adobe_XD-FF61F6?style=flat-square&logo=adobexd&logoColor=white)
@@ -89,13 +89,25 @@ I enjoy understanding a problem from both the technical and user perspectives 鈥
 ![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
 ![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)
 
+**Office & Productivity Tools**
+
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white)
+![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=flat-square&logo=microsoftword&logoColor=white)
+![Microsoft Teams](https://img.shields.io/badge/Microsoft_Teams-6264A7?style=flat-square&logo=microsoftteams&logoColor=white)
+![Synology Drive](https://img.shields.io/badge/Synology_Drive-0080FF?style=flat-square&logo=synology&logoColor=white)
+
 </div>
+
+**Enterprise Systems Exposure**
+
+Manufacturing Execution Systems (MES) 路 Warehouse Management Systems (WMS) 路 Inventory and Warehouse Management (iWMS) 路 SAP-integrated workflows 路 Enterprise application support
 
 **Core Competencies**
 
 Software Development 路 System Analysis 路 API Development & Integration 路 Database Management 路 Application Troubleshooting 路 Workflow Analysis 路 UI/UX Design 路 Wireframing & Prototyping 路 Motion Graphics 路 Technical Documentation 路 IT Hardware & System Support
 
-> HTML and CSS are listed as frontend fundamentals. The technology badges represent tools and technologies you have worked with; they do not imply equal proficiency in every item.
+> These badges represent tools and technologies I have used in development, design, documentation, and IT operations. They do not imply equal proficiency in every item.
 
 ## Selected Work & Areas of Focus
 
