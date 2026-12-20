@@ -20,7 +20,7 @@ Building practical software, analysing systems, and designing clear digital expe
 
 [![GitHub](https://img.shields.io/badge/GitHub-Rasith16-181717?style=flat-square&logo=github)](https://github.com/Rasith16)
 [![Behance](https://img.shields.io/badge/Behance-Portfolio-1769FF?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/rasithkhan16)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rasithkhan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/rasithkhan)
 ![Location](https://img.shields.io/badge/Location-India-138808?style=flat-square)
 
 </div>
@@ -95,9 +95,14 @@ These are selected projects and areas I have worked on or explored. Public sourc
 
 ## Design Portfolio
 
-My UI/UX and visual design work is available on [Behance](https://www.behance.net/rasithkhan16). For professional background and experience, connect with me on [LinkedIn](https://www.linkedin.com/in/rasithkhan).
+My UI/UX and visual design work is available on [Behance](https://www.behance.net/rasithkhan16). For professional background and experience, connect with me on [LinkedIn](https://in.linkedin.com/in/rasithkhan).
 
-A publicly indexed Behance project is [Recreate Desktop Status Bar](https://www.behance.net/gallery/214077511/Recreate-Desktop-Status-Bar), a desktop interface design exercise.
+**Featured design work:** [Recreate Desktop Status Bar](https://www.behance.net/gallery/214077511/Recreate-Desktop-Status-Bar) — a desktop interface recreation focused on the status-bar component.
+
+## Mentoring & Community
+
+- Contributed as a UI/UX design evaluator for a Naan Mudhalvan / HCL GUVI hackathon.
+- Supported the Naan Mudhalvan Student Implementation Program as a UI/UX design mentor, guiding student learning and case-study presentations.
 
 ## What I’m Exploring
 
@@ -123,7 +128,7 @@ A publicly indexed Behance project is [Recreate Desktop Status Bar](https://www.
 <div align="center">
 
 [![Behance](https://img.shields.io/badge/Behance-View_Design_Work-1769FF?style=for-the-badge&logo=behance)](https://www.behance.net/rasithkhan16)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rasithkhan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://in.linkedin.com/in/rasithkhan)
 [![GitHub](https://img.shields.io/badge/GitHub-View_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/Rasith16)
 
 </div>
