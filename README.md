@@ -104,7 +104,7 @@ Manufacturing Execution Systems (MES) · Warehouse Management Systems (WMS) · I
 
 Software Development · System Analysis · API Development & Integration · Database Management · Application Troubleshooting · Workflow Analysis · UI/UX Design · Wireframing & Prototyping · Motion Graphics · Technical Documentation · IT Hardware & System Support
 
-> These badges represent tools and technologies I have used in development, design, documentation, and IT operations. They do not imply equal proficiency in every item.
+> I work with a range of technologies and tools across software development, database management, UI/UX design, creative production, and IT operations. My experience and proficiency vary depending on the technology and its practical application.
 
 ## Selected Work & Areas of Focus
 
