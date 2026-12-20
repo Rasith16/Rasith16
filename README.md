@@ -97,6 +97,8 @@ These are selected projects and areas I have worked on or explored. Public sourc
 
 My UI/UX and visual design work is available on [Behance](https://www.behance.net/rasithkhan16). For professional background and experience, connect with me on [LinkedIn](https://www.linkedin.com/in/rasithkhan).
 
+A publicly indexed Behance project is [Recreate Desktop Status Bar](https://www.behance.net/gallery/214077511/Recreate-Desktop-Status-Bar), a desktop interface design exercise.
+
 ## What I’m Exploring
 
 - Reliable backend architecture and API development.
