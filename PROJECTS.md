@@ -51,32 +51,14 @@ A QR-based ordering platform for a single food business. Customers can browse th
 
 ## Product & UI/UX Design
 
-### ParkQwik — Smart Parking App UX Analysis
+### ParkQwik
 
-**Project type:** UI/UX internship case study · March–May 2025
+A UI/UX project covering two product experiences:
 
-ParkQwik is a smart parking app that helps users find and book parking spaces. The product also includes services such as EV charging, valet parking, and FASTag recharge.
+- **EV Charging Locator:** A user experience for discovering EV charging locations.
+- **FASTag Recharge Reminders:** A reminder experience to help users keep track of FASTag recharges.
 
-**UX areas analysed**
-
-1. **Onboarding and feature discovery**
-   - Identified that the existing introduction did not adequately guide new users through the app’s features.
-   - Proposed an interactive onboarding tutorial, contextual tooltips, and more visible introductory guidance.
-
-2. **Parking and EV charging loading experience**
-   - Identified delays when users load nearby parking and EV charging information.
-   - Proposed clearer loading indicators and progress feedback. The assignment also recommended technical options such as backend optimisation and caching; these are recommendations, not claims of implementation.
-
-3. **Referral journey**
-   - Identified that the referral entry point was unclear and the referral flow could confuse users.
-   - Proposed a dedicated referral section with clear instructions, a prominent link, reward details, and easy sharing options.
-
-**Prioritisation and measurement**
-
-- Compared the proposed improvements using a RICE-style prioritisation exercise.
-- Identified product measures such as parking sessions, active users, booking conversion, repeat bookings, and new-user adoption.
-
-**Design focus:** UX analysis, onboarding, information architecture, user flows, loading-state feedback, referral wireframes, feature prioritisation, and product metrics.
+**Design focus:** User journeys, information architecture, mobile interface design, and usability.
 
 ### Desktop Status Bar
 
